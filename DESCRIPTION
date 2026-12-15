@@ -1,0 +1,12 @@
+Package: kernelshift
+Type: Package
+Title: Permutation Tests for Multivariate Distribution Drift
+Version: 0.1.0
+Authors@R: person("Vishal", "Ranaut", role = c("aut", "cre"),
+    email = "49563231+vishalranaut@users.noreply.github.com")
+Description: Compare independent batches with exact Gaussian kernels or randomized Fourier features.
+    A two-sample statistic subtracts diagonal self-pairs from within-batch kernel sums. Random permutation of pooled labels calibrates the same statistic under exchangeability.
+License: Apache License (== 2.0)
+Encoding: UTF-8
+Depends: R (>= 4.2.0)
+Imports: stats
