@@ -7,3 +7,11 @@
 ^LICENSE$
 ^verify\.sh$
 ^\.gitattributes$
+^\.env($|\.)
+^\.Renviron($|\.)
+^\.Rprofile$
+^\.Rhistory$
+^\.RData$
+^\.Rproj\.user$
+^.*\.Rproj$
+^\.git$
